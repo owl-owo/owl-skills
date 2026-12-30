@@ -1,17 +1,17 @@
-# owl-prompt（通用提示词优化）
+# owl-prompt-optimizer（通用提示词优化）
 
-[查看英文运行文件](../../skills/owl-prompt/SKILL.md)。用当前对话模型改写提示词，无需额外依赖。
+[查看英文运行文件](../../skills/owl-prompt-optimizer/SKILL.md)。用当前对话模型改写提示词，无需额外依赖。
 
 ## 使用方法
 
 直接粘贴提示词，或指定一个 TXT 文件。
 
 ```text
-$owl-prompt 把这段提示词改得更清楚：根据现有退款流程，梳理客服和财务的分工。
+$owl-prompt-optimizer 把这段提示词改得更清楚：根据现有退款流程，梳理客服和财务的分工。
 ```
 
 ```text
-$owl-prompt 优化 inbox/prompt.txt 中的提示词
+$owl-prompt-optimizer 优化 inbox/prompt.txt 中的提示词
 ```
 
 ## 什么时候追问

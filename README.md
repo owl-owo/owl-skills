@@ -12,7 +12,7 @@
 | [`owl-beautify-readme`](./skills/owl-beautify-readme/SKILL.md) | Ready | 审计或改版 GitHub README，制作 SVG、混合合成图或 GIF | [阅读指南](./docs/owl-beautify-readme/README.md) |
 | [`owl-design-doc`](./skills/owl-design-doc/SKILL.md) | Ready | 编写、评审或重组技术设计文档，整合多版草稿，核对设计决定、流程与案例 | [阅读指南](./docs/owl-design-doc/README.md) |
 | [`owl-learn`](./skills/owl-learn/SKILL.md) | Ready | 规划学习路线，用具体案例引导自主练习，根据结果纠偏并接续进度 | [阅读指南](./docs/owl-learn/README.md) |
-| [`owl-prompt`](./skills/owl-prompt/SKILL.md) | Ready | 优化对话或 TXT 中的提示词，按需明确目标、职责和边界 | [阅读指南](./docs/owl-prompt/README.md) |
+| [`owl-prompt-optimizer`](./skills/owl-prompt-optimizer/SKILL.md) | Ready | 优化对话或 TXT 中的提示词，按需明确目标、职责和边界 | [阅读指南](./docs/owl-prompt-optimizer/README.md) |
 
 ## 安装与使用
 
