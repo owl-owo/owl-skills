@@ -1,4 +1,4 @@
-"""0-Token static validator for the owl-dev-skills personal Agent Skills repo.
+"""0-Token static validator for the owl-skills personal Agent Skills repo.
 
 Zero third-party dependencies (Python 3 stdlib only).
 

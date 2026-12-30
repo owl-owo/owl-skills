@@ -1,20 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340"
-     role="img" aria-labelledby="title description">
-  <title id="title">owl-dev-skills</title>
-  <desc id="description">Agent Skills for software development: owl-analyze reviews proposals and owl-beautify-readme improves repository documentation.</desc>
-  <rect x="1" y="1" width="1198" height="338" rx="20" fill="#F6F2E8" stroke="#B9AE99" stroke-width="2"/>
-
-  <g id="identity" fill="#25231E" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
-    <text x="64" y="119" font-size="88" font-weight="720" letter-spacing="-3">owl-dev-skills</text>
-    <text x="68" y="172" font-size="35" fill="#5D5549">Agent Skills for software development</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">owl-skills — Agent Skills for software development</title>
+  <desc id="desc">A collection of five skills for analyzing, designing, learning, refining prompts, and improving README files.</desc>
+  <rect width="1200" height="420" rx="18" fill="#172B27"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <text x="64" y="74" fill="#A9C4B7" font-size="21" font-weight="600" letter-spacing="2">AGENT SKILLS / SOFTWARE DEVELOPMENT</text>
+    <text x="60" y="160" fill="#F5F3E9" font-size="74" font-weight="700" letter-spacing="-2">owl-skills</text>
+    <text x="64" y="211" fill="#D1DFD4" font-size="29">Practical skills for the work you do.</text>
+    <text x="64" y="354" fill="#A9C4B7" font-size="21">CHOOSE A SKILL</text>
+    <path d="M64 374H525" stroke="#78998A" stroke-width="2"/>
+    <path d="M514 366L525 374 514 382" fill="none" stroke="#D2E6A3" stroke-width="2"/>
   </g>
-
-  <path d="M66 208H1134 M601 235V287" fill="none" stroke="#B9AE99" stroke-width="2"/>
-  <g id="skills" fill="#25231E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-     font-size="30">
-    <circle cx="76" cy="260" r="7" fill="#974625"/>
-    <text x="101" y="270">owl-analyze</text>
-    <circle cx="643" cy="260" r="7" fill="#974625"/>
-    <text x="668" y="270">owl-beautify-readme</text>
+  <g id="skill-specimen" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="23">
+    <path d="M637 57V363" stroke="#78998A" stroke-width="2"/>
+    <g fill="#D2E6A3" font-weight="700">
+      <text x="670" y="97">01</text><text x="670" y="157">02</text><text x="670" y="217">03</text><text x="670" y="277">04</text><text x="670" y="337">05</text>
+    </g>
+    <g fill="#F5F3E9">
+      <text x="727" y="97">owl-analyze</text>
+      <text x="727" y="157">owl-design-doc</text>
+      <text x="727" y="217">owl-learn</text>
+      <text x="727" y="277">owl-prompt-optimizer</text>
+      <text x="727" y="337">owl-beautify-readme</text>
+    </g>
   </g>
 </svg>

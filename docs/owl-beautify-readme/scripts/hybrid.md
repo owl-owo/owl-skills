@@ -2,7 +2,7 @@
 
 [英文工作流](../../../skills/owl-beautify-readme/references/hybrid-svg-production.md)
 
-需要新图片时，使用当前 Agent 环境提供的生图工具。抠图与合成使用随包脚本，需要 Python 3 和 Pillow，合成还需要 `rsvg-convert`。
+需要新图片时，使用当前 Agent 环境提供的生图工具。抠图与合成使用随包脚本，需要 Python 3 和 Pillow，合成还需要 `rsvg-convert`。以下命令从 `skills/owl-beautify-readme/` 目录运行，`/project/` 是待处理项目路径的示例。
 
 ```bash
 python3 scripts/prepare_subject.py /project/source.png /project/subject.png --key '#00ff00'
